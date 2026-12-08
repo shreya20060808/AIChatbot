@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Shreya's Assistant</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="app">
+
+        <header>
+            <div class="logo">✦</div>
+            <div>
+                <h2>Shreya's Assistant</h2>
+                <p>Your personal AI companion</p>
+            </div>
+            <button id="clearBtn" class="clear-btn">Clear chat</button>
+        </header>
+
+        <main id="chatBox">
+
+            <div class="welcome" id="welcome">
+                <div class="welcome-icon">✦</div>
+                <h1>How can I help you today?</h1>
+                <p>Ask me anything. Let's get started!</p>
+
+                <div class="suggestions">
+                    <button onclick="useSuggestion('Explain artificial intelligence simply')">
+                        Explain AI
+                    </button>
+
+                    <button onclick="useSuggestion('Give me a Python project idea')">
+                        Python project ideas
+                    </button>
+
+                    <button onclick="useSuggestion('Help me prepare for exams')">
+                        Study help
+                    </button>
+                </div>
+            </div>
+
+        </main>
+
+        <div class="input-area">
+            <div class="input-box">
+                <textarea id="userInput" placeholder="Message your AI assistant..." rows="1"></textarea>
+
+                <button id="sendBtn" onclick="sendMessage()">➤</button>
+            </div>
+
+            <p class="disclaimer">
+                AI can make mistakes. Verify important information.
+            </p>
+        </div>
+
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+
+</html>
